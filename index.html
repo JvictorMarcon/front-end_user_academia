@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catraca - Smart Fit Style</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-zinc-100 h-screen flex flex-col justify-center items-center font-sans">
+
+    <main class="bg-white rounded-[2.5rem] shadow-2xl p-8 w-full max-w-sm border-t-[10px] border-yellow-400 relative overflow-hidden">
+        
+        <div class="absolute -top-24 -right-24 w-48 h-48 bg-purple-600 opacity-5 rounded-full"></div>
+
+        <header class="text-center mb-8">
+            <h1 class="text-3xl font-black text-zinc-900 tracking-tighter italic uppercase">
+                SMART<span class="text-yellow-400">GYM</span>
+            </h1>
+            <p class="text-[10px] text-zinc-400 mt-1 uppercase font-black tracking-[0.3em]">Acesso de Alunos</p>
+        </header>
+
+        <div class="bg-zinc-900 rounded-2xl p-6 mb-8 shadow-2xl border-b-4 border-zinc-800">
+            <p class="text-yellow-400 text-[10px] uppercase font-black mb-2 tracking-widest text-center opacity-70">Identificação CPF</p>
+            <div id="visor" class="h-12 text-white text-3xl font-mono text-center tracking-[0.15em] flex items-center justify-center">
+                </div>
+            <div id="mensagem" class="mt-4 text-center text-xs font-black uppercase italic h-5 transition-all"></div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-4">
+            <button onclick="digitar('1')" class="h-16 bg-zinc-50 border-b-4 border-zinc-200 rounded-2xl text-2xl font-black text-zinc-800 hover:bg-yellow-400 hover:border-yellow-500 hover:text-black transition-all active:scale-95">1</button>
+            <button onclick="digitar('2')" class="h-16 bg-zinc-50 border-b-4 border-zinc-200 rounded-2xl text-2xl font-black text-zinc-800 hover:bg-yellow-400 hover:border-yellow-500 hover:text-black transition-all active:scale-95">2</button>
+            <button onclick="digitar('3')" class="h-16 bg-zinc-50 border-b-4 border-zinc-200 rounded-2xl text-2xl font-black text-zinc-800 hover:bg-yellow-400 hover:border-yellow-500 hover:text-black transition-all active:scale-95">3</button>
+            
+            <button onclick="digitar('4')" class="h-16 bg-zinc-50 border-b-4 border-zinc-200 rounded-2xl text-2xl font-black text-zinc-800 hover:bg-yellow-400 hover:border-yellow-500 hover:text-black transition-all active:scale-95">4</button>
+            <button onclick="digitar('5')" class="h-16 bg-zinc-50 border-b-4 border-zinc-200 rounded-2xl text-2xl font-black text-zinc-800 hover:bg-yellow-400 hover:border-yellow-500 hover:text-black transition-all active:scale-95">5</button>
+            <button onclick="digitar('6')" class="h-16 bg-zinc-50 border-b-4 border-zinc-200 rounded-2xl text-2xl font-black text-zinc-800 hover:bg-yellow-400 hover:border-yellow-500 hover:text-black transition-all active:scale-95">6</button>
+            
+            <button onclick="digitar('7')" class="h-16 bg-zinc-50 border-b-4 border-zinc-200 rounded-2xl text-2xl font-black text-zinc-800 hover:bg-yellow-400 hover:border-yellow-500 hover:text-black transition-all active:scale-95">7</button>
+            <button onclick="digitar('8')" class="h-16 bg-zinc-50 border-b-4 border-zinc-200 rounded-2xl text-2xl font-black text-zinc-800 hover:bg-yellow-400 hover:border-yellow-500 hover:text-black transition-all active:scale-95">8</button>
+            <button onclick="digitar('9')" class="h-16 bg-zinc-50 border-b-4 border-zinc-200 rounded-2xl text-2xl font-black text-zinc-800 hover:bg-yellow-400 hover:border-yellow-500 hover:text-black transition-all active:scale-95">9</button>
+            
+            <button onclick="limpar()" class="h-16 bg-zinc-100 border-b-4 border-zinc-200 rounded-2xl text-zinc-500 hover:bg-red-500 hover:border-red-700 hover:text-white transition-all active:scale-95 flex justify-center items-center">
+                <i class="fas fa-backspace text-xl"></i>
+            </button>
+            
+            <button onclick="digitar('0')" class="h-16 bg-zinc-50 border-b-4 border-zinc-200 rounded-2xl text-2xl font-black text-zinc-800 hover:bg-yellow-400 hover:border-yellow-500 hover:text-black transition-all active:scale-95">0</button>
+            
+            <button onclick="verificarAcesso()" class="h-16 bg-purple-700 border-b-4 border-purple-900 rounded-2xl text-white hover:bg-purple-600 transition-all active:scale-95 flex justify-center items-center shadow-lg">
+                <i class="fas fa-arrow-right text-xl"></i>
+            </button>
+        </div>
+
+        <footer class="mt-8 text-center">
+            <p class="text-[9px] text-zinc-400 font-bold uppercase tracking-widest">Powered by SmartAdmin v2.0</p>
+        </footer>
+
+    </main>
+
+    <script src="catraca.js"></script>
+</body>
+</html>
